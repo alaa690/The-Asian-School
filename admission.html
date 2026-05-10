@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+<link rel="icon" href="photos/logo.png" type="image/png">
+  <title>Admission - The Asian School Bahrain</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ 
+  <div class="navbar">
+    <img src="photos/logo.png" alt="The Asian School Logo" class="logo">
+    <h2>The Asian School</h2>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="admission.html" class="active">Admission</a>
+      <a href="updates.html">Updates</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+
+  <div class="admission-hero">
+    <div class="hero-overlay">
+      <h1>Admission</h1>
+      <p>Start your child’s learning journey with The Asian School Bahrain.</p>
+      <a href="#admission-form" class="hero-btn">Apply Now</a>
+    </div>
+  </div>
+
+  <div class="admission-section">
+    <h2>Admission Information</h2>
+    <p>
+      The Asian School Bahrain welcomes students from different backgrounds and provides a supportive learning environment.
+      Our admission process is simple and clear to help parents apply easily.
+    </p>
+  </div>
+
+  <div class="steps-section">
+    <h2>Admission Steps</h2>
+
+    <div class="steps-box">
+      <div class="step">
+        <h3>1. Fill the Form</h3>
+        <p>Parents complete the admission form with the student’s basic details.</p>
+      </div>
+
+      <div class="step">
+        <h3>2. Submit Documents</h3>
+        <p>Required documents such as ID, previous school record, and photos should be submitted.</p>
+      </div>
+
+      <div class="step">
+        <h3>3. School Review</h3>
+        <p>The school reviews the application and contacts the parents for the next step.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="form-section" id="admission-form">
+    <h2>Admission Form</h2>
+
+<form onsubmit="showMessage(event)">
+        <label>Student Name</label>
+      <input type="text" placeholder="Enter student name">
+
+      <label>Parent Name</label>
+      <input type="text" placeholder="Enter parent name">
+
+      <label>Email</label>
+      <input type="email" placeholder="Enter email address">
+
+      <label>Phone Number</label>
+      <input type="text" placeholder="Enter phone number">
+
+      <label>Grade Applying For</label>
+      <input type="text" placeholder="Example: Grade 5">
+
+      <label>Message</label>
+      <textarea placeholder="Write your message here"></textarea>
+      <button type="submit">Submit Application</button>
+
+  </div>
+
+  <div class="feedback-section">
+    <h2>Parent Feedback</h2>
+    <div class="feedback-card">
+      <p>
+        “The admission process was easy and clear. The school staff were helpful and friendly.”
+      </p>
+      <span>⭐⭐⭐⭐⭐</span>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>&copy; 2026 The Asian School Bahrain. All Rights Reserved.</p>
+  </div>
+<script>
+function showMessage(event) {
+  event.preventDefault(); 
+
+  alert("Your application has been submitted successfully!");
+
+  document.querySelector("form").reset();
+}
+</script>
+</body>
+</html>

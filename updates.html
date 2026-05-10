@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+<link rel="icon" href="photos/logo.png" type="image/png">
+  <title>Updates - The Asian School Bahrain</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<id="top">
+ 
+  <div class="navbar">
+    <img src="photos/logo.png" alt="The Asian School Logo" class="logo">
+    <h2>The Asian School</h2>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="admission.html">Admission</a>
+      <a href="updates.html" class="active">Updates</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+
+  <div class="page-header">
+    <h1>School Updates</h1>
+    <p>Stay connected with the latest school news, events, and announcements.</p>
+  </div>
+
+  <div class="section">
+    <h2>Latest Updates</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Calendar</h3>
+        <p>View important academic dates and school events.</p>
+      </div>
+
+      <div class="card">
+        <h3>Circulars</h3>
+        <p>Read important notices and announcements from the school.</p>
+      </div>
+
+      <div class="card">
+        <h3>Newsletter</h3>
+        <p>Explore school achievements, activities, and monthly highlights.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section light">
+    <h2>Image Gallery</h2>
+    <p>Some moments from school activities and events.</p>
+
+   <div class="gallery">
+  <img src="photos/gallery1.jpg" alt="School event" onclick="openLightbox(this.src)">
+  <img src="photos/gallery2.jpg" alt="Students activity" onclick="openLightbox(this.src)">
+  <img src="photos/gallery3.jpg" alt="Classroom activity" onclick="openLightbox(this.src)">
+  <img src="photos/gallery4.jpg" alt="School campus" onclick="openLightbox(this.src)">
+  <img src="photos/gallery5.jpg" alt="Sports activity" onclick="openLightbox(this.src)">
+</div>
+
+<div id="lightbox" class="lightbox">
+  <span onclick="closeLightbox()">&times;</span>
+  <img id="lightbox-img" src="" alt="Enlarged gallery image">
+</div>
+  </div>
+
+  <div class="footer">
+    <p>© 2026 The Asian School, Bahrain</p>
+  </div>
+<a href="#top" class="top-btn">↑</a>
+<script src="script.js"></script>
+</body>
+</html>
